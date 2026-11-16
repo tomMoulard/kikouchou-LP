@@ -52,7 +52,7 @@
   <p class="legal__langs"><a href="#en" hreflang="en">English</a><a href="#fr" hreflang="fr" lang="fr">Français</a></p>
   <section id="en" lang="en">
     <h1>Privacy</h1>
-    <p class="legal__meta">Last updated 27 September 2026. This page covers the website at app.kikouchou.app and the Kikouchou apps for iPhone, iPad and Android.</p>
+    <p class="legal__meta">Last updated 16 November 2026. This page covers the website at app.kikouchou.app and the Kikouchou apps for iPhone, iPad and Android.</p>
 
     <h2>Your trips stay on your device</h2>
     <p>A trip, its rooms, its guests, its rides and its money are saved on the device you use, in the storage of the browser or of the app. Nothing about a trip leaves the device until you share it. You can use Kikouchou without an account.</p>
@@ -60,18 +60,24 @@
     <h2>An account, when you share</h2>
     <p>To share a trip and edit it with other people, you sign in. Kikouchou then keeps your email address, the name your sign-in provider gives, and an account number. The account and the shared trips are stored with Supabase, on European servers.</p>
     <p>A shared trip is stored on the server so that every member sees the same plan: the guests' names, the stay dates, the rooms, the rides, the pickup places and the shared money. Anybody who has an invite link can read the trip it opens, so share the link only with the group.</p>
+    <p>A photo you add to a shared trip or to one of its rooms is stored with it, and only the trip's members can see it. Before a photo leaves the device, Kikouchou makes it smaller and removes the place where it was taken.</p>
+
+    <h2>Your contacts</h2>
+    <p>In the iPhone, iPad and Android apps, Kikouchou can suggest people from your contacts while you type a guest's name, if you allow it. The search runs on your device. Only the contact you pick is saved, as the guest's name and phone number, and it leaves the device only in a trip you share.</p>
+
+    <h2>The assistant</h2>
+    <p>The assistant needs an account. Each question sends the trip's details, guests' names, phone numbers and notes included, to the Kikouchou server at api.kikouchou.app, then to OpenRouter and to the company that runs the model. OpenRouter chooses that model for each question. The Kikouchou server does not keep your questions: it only counts how many each account asks in a day. The app tells you this before your first question.</p>
 
     <h2>Trip reminders</h2>
     <p>If you turn reminders on, Kikouchou keeps the address your browser or phone gives for notifications, and the trip it is for. The reminders go through the push service of your browser, of Apple or of Google. A reminder names a place and a time until the event. It never names a guest.</p>
 
     <h2>How the app is used</h2>
-    <p>Kikouchou measures how the app is used with PostHog, hosted in the European Union. It records what you do in the app, such as creating a trip or adding a room, with the type of device and browser. Invite links and the keys of shared trips are removed from these records. When you use the assistant, the question you type is recorded too, to learn whether the assistant answers it.</p>
+    <p>Kikouchou measures how the app is used with PostHog, hosted in the European Union. It records what you do in the app, such as creating a trip or adding a room, with the type of device and browser, and the errors that happen in the app. Invite links and the keys of shared trips are removed from these records. When you use the assistant, the question you type is recorded too, to learn whether the assistant answers it.</p>
     <p>On the website only, the Meta pixel and Google's tags measure the ad campaigns that bring people to Kikouchou. They do not run in the iPhone, iPad and Android apps.</p>
 
     <h2>Services the app talks to</h2>
     <ul>
       <li>Maps come from OpenStreetMap and CARTO. A place you search for is sent to Nominatim, the OpenStreetMap search service.</li>
-      <li>The assistant runs on your device. Its model is downloaded from Hugging Face the first time you use it. Your questions are not sent to a model on a server.</li>
       <li>A shared link shows a preview card, drawn by share.kikouchou.app, with the trip's name, its dates and the guests' initials.</li>
     </ul>
 
@@ -84,7 +90,7 @@
   </section>
   <section id="fr" lang="fr">
     <h1>Confidentialité</h1>
-    <p class="legal__meta">Mis à jour le 27 septembre 2026. Cette page concerne le site app.kikouchou.app et les apps Kikouchou pour iPhone, iPad et Android.</p>
+    <p class="legal__meta">Mis à jour le 16 novembre 2026. Cette page concerne le site app.kikouchou.app et les apps Kikouchou pour iPhone, iPad et Android.</p>
 
     <h2>Vos voyages restent sur votre appareil</h2>
     <p>Un voyage, ses chambres, ses invités, ses trajets et son argent sont enregistrés sur l'appareil que vous utilisez, dans le stockage du navigateur ou de l'app. Rien d'un voyage ne quitte l'appareil tant que vous ne le partagez pas. Kikouchou s'utilise sans compte.</p>
@@ -92,18 +98,24 @@
     <h2>Un compte, pour partager</h2>
     <p>Pour partager un voyage et le modifier à plusieurs, vous vous connectez. Kikouchou garde alors votre adresse e-mail, le nom que donne votre service de connexion et un numéro de compte. Le compte et les voyages partagés sont hébergés chez Supabase, sur des serveurs européens.</p>
     <p>Un voyage partagé est enregistré sur le serveur pour que chaque membre voie le même plan : les noms des invités, les dates de séjour, les chambres, les trajets, les lieux de rendez-vous et l'argent du groupe. Toute personne qui a un lien d'invitation peut lire le voyage qu'il ouvre : ne partagez ce lien qu'avec le groupe.</p>
+    <p>Une photo que vous ajoutez à un voyage partagé ou à l'une de ses chambres est enregistrée avec lui, et seuls les membres du voyage peuvent la voir. Avant qu'une photo quitte l'appareil, Kikouchou la réduit et retire le lieu où elle a été prise.</p>
+
+    <h2>Vos contacts</h2>
+    <p>Dans les apps iPhone, iPad et Android, Kikouchou peut proposer des personnes de vos contacts pendant que vous tapez le nom d'un invité, si vous l'autorisez. La recherche se fait sur votre appareil. Seul le contact que vous choisissez est enregistré, comme nom et numéro de téléphone de l'invité, et il ne quitte l'appareil que dans un voyage que vous partagez.</p>
+
+    <h2>L'assistant</h2>
+    <p>L'assistant demande un compte. Chaque question envoie les informations du voyage, noms, numéros de téléphone et notes des invités compris, au serveur Kikouchou à l'adresse api.kikouchou.app, puis à OpenRouter et à l'entreprise qui fait fonctionner le modèle. OpenRouter choisit ce modèle pour chaque question. Le serveur Kikouchou ne garde pas vos questions : il compte seulement combien chaque compte en pose par jour. L'app vous le dit avant votre première question.</p>
 
     <h2>Les rappels de voyage</h2>
     <p>Si vous activez les rappels, Kikouchou garde l'adresse de notification que donne votre navigateur ou votre téléphone, et le voyage concerné. Les rappels passent par le service de notification de votre navigateur, d'Apple ou de Google. Un rappel indique un lieu et un délai. Il ne nomme jamais un invité.</p>
 
     <h2>Comment l'app est utilisée</h2>
-    <p>Kikouchou mesure l'usage de l'app avec PostHog, hébergé dans l'Union européenne. Il enregistre ce que vous faites dans l'app, comme créer un voyage ou ajouter une chambre, avec le type d'appareil et de navigateur. Les liens d'invitation et les clés des voyages partagés sont retirés de ces enregistrements. Quand vous utilisez l'assistant, la question que vous tapez est aussi enregistrée, pour savoir si l'assistant y répond.</p>
+    <p>Kikouchou mesure l'usage de l'app avec PostHog, hébergé dans l'Union européenne. Il enregistre ce que vous faites dans l'app, comme créer un voyage ou ajouter une chambre, avec le type d'appareil et de navigateur, et les erreurs qui se produisent dans l'app. Les liens d'invitation et les clés des voyages partagés sont retirés de ces enregistrements. Quand vous utilisez l'assistant, la question que vous tapez est aussi enregistrée, pour savoir si l'assistant y répond.</p>
     <p>Sur le site seulement, le pixel Meta et les balises Google mesurent les campagnes publicitaires qui amènent des personnes sur Kikouchou. Ils ne fonctionnent pas dans les apps iPhone, iPad et Android.</p>
 
     <h2>Les services que l'app contacte</h2>
     <ul>
       <li>Les cartes viennent d'OpenStreetMap et de CARTO. Un lieu que vous recherchez est envoyé à Nominatim, le service de recherche d'OpenStreetMap.</li>
-      <li>L'assistant fonctionne sur votre appareil. Son modèle est téléchargé depuis Hugging Face la première fois. Vos questions ne sont pas envoyées à un modèle sur un serveur.</li>
       <li>Un lien partagé affiche un aperçu, dessiné par share.kikouchou.app, avec le nom du voyage, ses dates et les initiales des invités.</li>
     </ul>
 
