@@ -102,7 +102,7 @@
 
     var canonical = doc.querySelector('link[rel="canonical"]');
     if (canonical) {
-      canonical.href = 'https://www.kikouchou.app/' + (lang === DEFAULT_LOCALE ? '' : '?lang=' + lang);
+      canonical.href = 'https://kikouchou.app/' + (lang === DEFAULT_LOCALE ? '' : '?lang=' + lang);
     }
 
     // The hero headline listens for this to drop a flip that the new copy replaced.

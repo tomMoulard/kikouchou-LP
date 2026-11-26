@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.kikouchou.app/sitemap.xml
+Sitemap: https://kikouchou.app/sitemap.xml

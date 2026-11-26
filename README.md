@@ -4,7 +4,7 @@ The landing page for [Kikouchou](https://app.kikouchou.app) — the app that tak
 the mental load of a group holiday off the person organising it: who sleeps
 where, and who is picking up whom.
 
-- **Live:** <https://www.kikouchou.app>
+- **Live:** <https://kikouchou.app>
 - **The app:** <https://app.kikouchou.app>
 - **The app's source:** <https://github.com/tomMoulard/kikouchou>
 
@@ -27,7 +27,7 @@ assets/analytics-config.js   PostHog key + persistence choice
 assets/analytics.js          PostHog loader
 assets/img/                  logo, favicon, icons, Open Graph image
 assets/fonts/                Bricolage Grotesque, Instrument Sans, Caveat (self-hosted)
-CNAME                        www.kikouchou.app
+CNAME                        kikouchou.app
 site.webmanifest             icon + name metadata for the browser
 sitemap.xml robots.txt
 ```
@@ -219,15 +219,36 @@ install prompt, and those steps are the only path there.
 
 ## DNS
 
-`CNAME` claims `www.kikouchou.app`. For that to resolve, the domain needs:
+The site lives on the bare domain, `kikouchou.app`. Every canonical URL,
+hreflang link, Open Graph URL, the sitemap and `robots.txt` name it, and
+`www.kikouchou.app` only redirects to it. The Pages site deploys from a
+workflow, so GitHub ignores the `CNAME` file: the custom domain that counts is
+the one in the repository's Pages settings, and it must stay `kikouchou.app`.
+The file is kept so the two never disagree.
+
+The domain needs these records:
 
 | record | name  | value                     |
 |--------|-------|---------------------------|
+| A      | `@`   | `185.199.108.153` … `111.153` (GitHub Pages apex IPs) |
+| AAAA   | `@`   | `2606:50c0:8000::153` … `8003::153` |
 | CNAME  | `www` | `tommoulard.github.io`    |
-| A      | `@`   | `185.199.108.153` … `111.153` (GitHub Pages apex IPs), to redirect the bare domain |
+
+The `www` record must point to `tommoulard.github.io`, not to `kikouchou.app`.
+Only then does GitHub add `www` to the certificate and answer it with a 301 to
+the bare domain. Pointed at `kikouchou.app`, `www` reached the right servers
+with a certificate for the bare domain alone, and every browser showed
+`NET::ERR_CERT_COMMON_NAME_INVALID`. Google still listed `www` first, because
+this page told it that `www` was the canonical address.
 
 Then enable **Enforce HTTPS** in the repository's Pages settings once the
-certificate has been issued.
+certificate covers both names. Check it from the outside:
+
+```bash
+curl -sS -o /dev/null -w '%{http_code} %{redirect_url}\n' https://www.kikouchou.app/
+```
+
+It must print `301 https://kikouchou.app/`.
 
 ## Keeping the copy honest
 

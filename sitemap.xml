@@ -2,20 +2,20 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://www.kikouchou.app/</loc>
+    <loc>https://kikouchou.app/</loc>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.kikouchou.app/?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.kikouchou.app/?lang=fr"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.kikouchou.app/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kikouchou.app/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kikouchou.app/?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kikouchou.app/"/>
   </url>
   <url>
-    <loc>https://www.kikouchou.app/privacy.html</loc>
+    <loc>https://kikouchou.app/privacy.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://www.kikouchou.app/delete-account.html</loc>
+    <loc>https://kikouchou.app/delete-account.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
