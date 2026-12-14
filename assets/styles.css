@@ -1473,6 +1473,8 @@ kbd {
   font-size: var(--step-1);
   color: #ddd3de;
 }
+/* app.js hides the App Store links on a device that is not from Apple. */
+[data-apple-only][hidden] { display: none; }
 .cta__actions { display: flex; flex-wrap: wrap; gap: .75rem; justify-content: center; margin-top: 2.25rem; }
 .cta .btn--ghost { --btn-fg: var(--kk-creme); border-color: rgba(246, 240, 228, .35); }
 .cta .btn--ghost:hover { --btn-bg: rgba(246, 240, 228, .1); border-color: rgba(246, 240, 228, .6); }

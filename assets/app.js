@@ -12,6 +12,7 @@
  *   4. reveal    — scroll-in animation, skipped for reduced-motion users
  *   5. flap      - flips the hero question letter by letter, like a station board
  *   6. vsl       - play/pause for the hero's animated sales letter
+ *   7. apple     - shows the App Store links on Apple devices only
  */
 (function () {
   'use strict';
@@ -432,5 +433,21 @@
         syncVslMode = function () { vsl.classList.toggle('is-stepping', reducedQuery.matches); };
     syncVslMode();
     if (reducedQuery.addEventListener) reducedQuery.addEventListener('change', syncVslMode);
+  }
+
+  /* ====================================================================
+     7. Apple-only links
+     ====================================================================
+     The App Store links are useless on Android, Windows or Linux, so they
+     are hidden there. Every Apple browser names its device in the user agent:
+     iPhone, iPod, iPad (before iPadOS 13), and "Macintosh" for a Mac, an iPad
+     on iPadOS 13 and later, and an Apple Vision Pro. A visitor without
+     JavaScript keeps the links, because the markup shows them. */
+  var appleOnly = doc.querySelectorAll('[data-apple-only]'),
+      uaPlatform = navigator.userAgentData && navigator.userAgentData.platform,
+      isApple = /^(macOS|iOS)$/.test(uaPlatform || '') ||
+        /iPhone|iPad|iPod|Macintosh/.test(navigator.userAgent);
+  if (!isApple) {
+    appleOnly.forEach(function (el) { el.hidden = true; });
   }
 })();
