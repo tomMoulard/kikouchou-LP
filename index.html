@@ -109,6 +109,8 @@ function gtag_report_conversion(url) {
 <meta name="theme-color" content="#0F172A" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#F6F0E4" media="(prefers-color-scheme: light)">
 <meta name="color-scheme" content="light dark">
+<!-- Safari on iPhone shows its own banner that opens the App Store page. -->
+<meta name="apple-itunes-app" content="app-id=6835237621">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Kikouchou">
@@ -165,6 +167,7 @@ function gtag_report_conversion(url) {
       "inLanguage": ["en", "fr"],
       "license": "https://opensource.org/licenses/MIT",
       "isAccessibleForFree": true,
+      "installUrl": "https://apps.apple.com/app/id6835237621",
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
       "featureList": [
         "Room assignment with bed capacity",
@@ -898,6 +901,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <svg aria-hidden="true"><use href="#i-download"/></svg>
         <span data-i18n="cta.install">Install on your phone</span>
       </a>
+      <a class="btn btn--ghost btn--lg" href="https://apps.apple.com/app/id6835237621" rel="noopener" data-cta="app-store">
+        <span data-i18n="cta.appStore">Download on the App Store</span>
+      </a>
     </div>
     <p class="cta__fine" data-i18n="final.fine">
       The plan opens with no signal. You need an account only to edit it with others.
@@ -927,6 +933,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <h2 data-i18n="footer.product">Product</h2>
         <ul>
           <li><a href="https://app.kikouchou.app" data-cta="footer" data-i18n="cta.open">Open the app</a></li>
+          <li><a href="https://apps.apple.com/app/id6835237621" rel="noopener" data-cta="footer-app-store" data-i18n="footer.appStore">iPhone app</a></li>
           <li><a href="#rooms" data-i18n="nav.rooms">Rooms</a></li>
           <li><a href="#money" data-i18n="nav.money">Money</a></li>
         </ul>

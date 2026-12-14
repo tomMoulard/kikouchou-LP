@@ -168,7 +168,8 @@ invent a visitor.
 
 Captured: one pageview, autocaptured clicks (so click maps and heatmaps work),
 `landing_cta_clicked` (with which of the five CTAs it was — `header`, `hero`,
-`cta-band`, `install`, `footer`), and `landing_language_switched`.
+`cta-band`, `install`, `footer`), and `landing_language_switched`. The App Store
+links report `app-store` (the CTA band) and `footer-app-store`.
 
 ### Session recording
 

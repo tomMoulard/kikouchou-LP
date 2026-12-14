@@ -204,11 +204,13 @@ window.KKC_I18N.fr = {
   "final.lede": "Créez le voyage, partagez le lien, et laissez chacun régler son lit et son train. Deux minutes, et ça cesse d’être le problème d’une seule personne.",
 
   "cta.install": "Installer sur votre téléphone",
+  "cta.appStore": "Télécharger dans l’App Store",
 
   "final.fine": "Le plan s’ouvre sans réseau. Un compte ne sert qu’à le modifier à plusieurs.",
 
   "footer.about": "Une petite app pour la partie la moins reposante des vacances en groupe : qui dort où, et qui va chercher qui. Comme ça, tout ne repose pas sur une seule tête.",
   "footer.product": "Produit",
+  "footer.appStore": "App iPhone",
   "footer.good": "Bon à savoir",
   "footer.privacy": "Votre voyage est enregistré sur votre appareil. Un compte seulement quand vous éditez à plusieurs, sur des serveurs européens.",
   "footer.install": "Installez-le sur l’écran d’accueil de votre iPhone, de votre Android ou de votre ordinateur",
